@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | Portfólio de Neri Everton</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<header>
+  <p class="marca">Neri Everton — Programação Web</p>
+  <nav><a href="index.html">Início</a><a href="habilidades.html">Habilidades</a><a href="projectos.html">Projectos</a><a href="contacto.html" class="ativo">Contacto</a></nav>
+</header>
+<main>
+<h1>Contacto</h1>
+<p>Quer propor um trabalho ou tirar uma dúvida? Preencha o formulário ou use uma das redes abaixo.</p>
+<hr>
+
+<h2>Envie uma mensagem</h2>
+<form action="mailto:neri.everton@exemplo.com" method="post" enctype="text/plain">
+  <label for="nome">Nome</label>
+  <input type="text" id="nome" name="nome" required>
+
+  <label for="email">Email</label>
+  <input type="email" id="email" name="email" required>
+
+  <label for="assunto">Assunto</label>
+  <select id="assunto" name="assunto">
+    <option>Proposta de trabalho</option>
+    <option>Dúvida</option>
+    <option>Outro</option>
+  </select>
+
+  <label for="mensagem">Mensagem</label>
+  <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+
+  <button type="submit">Enviar mensagem</button>
+</form>
+<hr>
+
+<h2>Redes sociais</h2>
+<p class="redes">
+  <a href="https://github.com/neri-everton" target="_blank" rel="noopener">GitHub</a>
+  <a href="https://www.linkedin.com/in/neri-everton" target="_blank" rel="noopener">LinkedIn</a>
+  <a href="https://wa.me/258840000002" target="_blank" rel="noopener">WhatsApp</a>
+  <a href="mailto:neri.everton@exemplo.com">Email</a>
+</p>
+<hr>
+
+<h2>Horário de disponibilidade</h2>
+<div class="tabela-wrap">
+<table border="2" align="center" cellpadding="10" cellspacing="0" bgcolor="#ffffff">
+  <caption>Tabela 2 — Quando pode falar comigo</caption>
+  <tr>
+    <th>Dia</th>
+    <th class="centro-celula">Horário</th>
+    <th>Como contactar</th>
+  </tr>
+  <tr bgcolor="#ebe8fa">
+    <td>Segunda e Terça</td>
+    <td align="center">19:00 – 22:00</td>
+    <td>Email</td>
+  </tr>
+  <tr>
+    <td>Quarta e Quinta</td>
+    <td align="center">15:00 – 18:00</td>
+    <td>WhatsApp</td>
+  </tr>
+  <tr bgcolor="#ebe8fa">
+    <td>Sexta</td>
+    <td align="center">Indisponível</td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>Fim-de-semana</td>
+    <td align="center">10:00 – 13:00</td>
+    <td>Email ou chamada</td>
+  </tr>
+</table>
+</div>
+<p class="centro pequeno">Fuso horário: Maputo (CAT, UTC+2)</p>
+</main>
+<footer>
+  <p>Portfólio da Avaliação Sumativa Nº 1 — ITEC, CV4-TSI, Turma A<br>
+  Módulo: Construir páginas web estáticas (UC TIC014016)</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,39 @@
+/* Estilo externo - Neri Everton */
+:root{--tinta:#1c1b22;--papel:#f6f5fb;--escuro:#241f4a;--principal:#5b3fd1;--destaque:#2dd4a7;--linha:#d3cfea;--zebra:#ebe8fa}
+*{box-sizing:border-box}
+body{margin:0;font-family:Verdana,Geneva,sans-serif;font-size:17px;line-height:1.65;color:var(--tinta);background:var(--papel)}
+header{background:var(--escuro);padding:18px 24px;text-align:center}
+header .marca{font-family:"Courier New",Courier,monospace;font-size:26px;color:var(--destaque);margin:0 0 8px 0}
+nav a{color:#fff;text-decoration:none;margin:0 11px;padding-bottom:3px;border-bottom:3px solid transparent;display:inline-block}
+nav a:hover,nav a.ativo{border-bottom-color:var(--destaque)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--destaque);outline-offset:2px}
+main{max-width:900px;margin:0 auto;padding:32px 24px}
+h1{font-family:"Courier New",Courier,monospace;font-size:40px;color:var(--escuro);margin:0 0 12px;line-height:1.15}
+h2{font-family:"Courier New",Courier,monospace;font-size:27px;color:var(--principal);margin-top:36px}
+h3{font-size:20px;color:var(--escuro);margin-bottom:4px}
+p{max-width:68ch}
+a{color:var(--principal)}
+hr{border:0;border-top:2px solid var(--linha);margin:32px 0}
+.centro{text-align:center}.direita{text-align:right}.justificado{text-align:justify}
+.destaque{color:var(--principal);font-weight:bold}
+.pequeno{font-size:14px;color:#4a5a66}
+.apresentacao{display:flex;gap:32px;align-items:center;flex-wrap:wrap}
+.apresentacao img{width:240px;height:240px;object-fit:cover;border-radius:18px;border:6px solid var(--destaque);flex:none}
+.apresentacao div{flex:1;min-width:260px}
+.projecto{display:flex;gap:24px;align-items:flex-start;flex-wrap:wrap;margin-bottom:8px}
+.projecto img{width:300px;max-width:100%;height:auto;border:1px solid var(--linha)}
+.projecto div{flex:1;min-width:240px}
+.tabela-wrap{overflow-x:auto}
+table{border-collapse:collapse;margin:16px auto;background:#fff}
+th,td{padding:10px 14px;text-align:left;vertical-align:top}
+th{background:var(--escuro);color:#fff;font-family:"Courier New",Courier,monospace}
+tr:nth-child(even) td{background:var(--zebra)}
+caption{font-style:italic;padding:6px;color:#4a5a66}
+.centro-celula{text-align:center}
+form{background:#fff;border:1px solid var(--linha);padding:20px;max-width:560px}
+label{display:block;font-weight:bold;margin-top:14px}
+input,textarea,select{width:100%;padding:9px;font:inherit;border:1px solid #8a8a8a;margin-top:4px}
+button{margin-top:18px;background:var(--principal);color:#fff;border:0;padding:11px 24px;font:inherit;font-weight:bold;cursor:pointer}
+button:hover{background:var(--escuro)}
+.redes a{display:inline-block;margin-right:18px}
+footer{background:var(--escuro);color:#e6e6e6;text-align:center;padding:18px;font-size:14px}
